@@ -1,0 +1,16 @@
+# docker compose up -d   →  http://SUNUCU:8765
+services:
+  web:
+    build: .
+    ports: ["8765:8765"]
+    volumes: ["./veri:/app/veri"]
+    environment:
+      - APP_ANAHTAR=${APP_ANAHTAR}
+    restart: unless-stopped
+  worker:
+    build: .
+    command: ["python", "worker.py"]
+    volumes: ["./veri:/app/veri"]
+    environment:
+      - APP_ANAHTAR=${APP_ANAHTAR}
+    restart: unless-stopped
