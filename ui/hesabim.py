@@ -62,7 +62,7 @@ def _hesap_formu():
         c1, c2 = st.columns(2)
         eposta = c1.text_input("Gönderen e-posta adresiniz", value=h.eposta).strip()
         gorunen = c2.text_input("Alıcının göreceği ad", value=h.gorunen_ad or u.ad_soyad,
-                                help="ör. 'Mert Köse | Gökerplast'")
+                                help="ör. 'Ad Soyad | Şirket Adı'")
         if tur not in ("graph", "outlook_masaustu"):
             v = SAGLAYICILAR[tur]
             c1, c2 = st.columns([3, 1])
@@ -82,7 +82,7 @@ def _hesap_formu():
         imza_unvan_y = c1.text_input("Unvan (yabancı dillerdeki mailler için)", value=h.imza_unvan_yabanci,
                                      placeholder="Sales Manager")
         imza_tel = c2.text_input("Telefon", value=h.imza_telefon)
-        imza_web = c1.text_input("Web sitesi", value=h.imza_web or "gokerplast.com.tr")
+        imza_web = c1.text_input("Web sitesi", value=h.imza_web or "")
         imza_gorsel = c2.file_uploader("İmza görseli (PNG/JPG, en fazla 1 MB)", type=["png", "jpg", "jpeg"],
                                        help="Logonuz ya da imza görseliniz; mailin altında imzanın yanında görünür. "
                                             "Yüklemezseniz şirket logosu kullanılır.")
@@ -154,7 +154,7 @@ def _okuma():
     url = h.web_posta_url or "https://outlook.office.com/mail/"
     if yontem == "web":
         url = st.text_input("Outlook web adresi", value=url,
-                            help="Şirketiniz kendi sunucusunu kullanıyorsa (ör. https://mail.gokerplast.com/owa) onu yazın.")
+                            help="Şirketiniz kendi sunucusunu kullanıyorsa (ör. https://mail.sirketiniz.com/owa) onu yazın.")
     if yontem != h.okuma_yontemi or (yontem == "web" and url != (h.web_posta_url or "")):
         with oturum() as s:
             db_h = s.get(MailHesabi, h.id)

@@ -14,7 +14,7 @@ from .config import ZAMAN_DILIMI
 from .db import (Gorusme, Hatirlatma, Kampanya, Kullanici, MailHesabi, Mesaj, Musteri, Siparis, Yanit, ayar_oku,
                  kaydet_islem, simdi)
 
-from .kisi import tarih_iso, urun_kalemleri
+from .kisi import URUN_KODU_RE, tarih_iso, urun_kalemleri
 
 TZ = ZoneInfo(ZAMAN_DILIMI)
 
@@ -103,7 +103,7 @@ def siparisleri_ice_aktar(s, kullanici_id, df, kolon, yonetici=False):
         if urun:
             g["metin"].append(urun + (f" ({int(adet):,} adet)".replace(",", ".") if adet else ""))
             if adet:
-                kod = re.search(r"\b(GP\s?\d+)", urun)
+                kod = re.search(URUN_KODU_RE, urun)
                 if kod:
                     g["kalemler"][kod.group(1).replace(" ", "")] += int(adet)
             else:
@@ -136,7 +136,7 @@ def siparis_ekle(s, kullanici_id, musteri, tarih, tutar=0.0, para="TRY", urun_me
     sp = Siparis(musteri_id=musteri.id, sahip_id=musteri.sahip_id, tarih=tarih, tutar=float(tutar or 0),
                  para_birimi=para, urun_metni=urun_metni, belge_no=belge_no, notlar=notlar, kaynak="elle",
                  urunler=json.dumps(urun_kalemleri(urun_metni) or
-                                    [[k.replace(" ", ""), 0] for k in re.findall(r"\bGP\s?\d+", urun_metni)]),
+                                    [[k.replace(" ", ""), 0] for k in re.findall(URUN_KODU_RE, urun_metni)]),
                  kampanya_id=kampanya_atfi(s, musteri.id, tarih))
     s.add(sp)
     s.flush()

@@ -101,8 +101,8 @@ def _yeni_kampanya():
                                    "filtrelerine takılabilir; 20-60 sn güvenlidir. 60 sn ≈ saatte 60 mail.")
     hafta_ici = c5.checkbox("Sadece hafta içi", value=True)
     with st.expander("👥 Bilgi (CC) / Gizli (BCC) ve 📎 ekler", expanded=False):
-        cc = st.text_input("Her maile CC", placeholder="mudur@gokerplast.com.tr")
-        bcc = st.text_input("Her maile BCC (alıcı görmez)", placeholder="arsiv@gokerplast.com.tr")
+        cc = st.text_input("Her maile CC", placeholder="mudur@sirketiniz.com")
+        bcc = st.text_input("Her maile BCC (alıcı görmez)", placeholder="arsiv@sirketiniz.com")
         genel_ekler = st.file_uploader("Ekler — tüm dillere (toplam 4 MB'ı geçmesin)", accept_multiple_files=True, key="ek_genel")
         dil_ekleri = {}
         for kod in hedef_dil.index:

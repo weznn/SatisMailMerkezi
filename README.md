@@ -1,4 +1,4 @@
-# 📨 Gökerplast Satış Mail Merkezi
+# 📨 Satış Mail Merkezi
 
 Satış ekibi için çok kullanıcılı **kampanya gönderimi + otomatik takip + geri dönüş takibi** uygulaması.
 v4 tek dosyalık kampanya programının ve geri dönüş takibinin birleşmiş, ekip için yeniden yazılmış hâli.
@@ -43,6 +43,15 @@ v4 tek dosyalık kampanya programının ve geri dönüş takibinin birleşmiş, 
 > Bilgisayar her açıldığında otomatik başlasın istiyorsanız `baslat_windows.bat` dosyasının kısayolunu
 > `shell:startup` klasörüne koyun.
 
+### A2) Mac
+1. [Python 3.10+](https://www.python.org/downloads/) kurun (Anaconda/Homebrew da olur).
+2. Klasörü istediğiniz yere koyun ve `baslat_mac.command` dosyasına çift tıklayın.
+   İlk seferde kurulum yapar (birkaç dakika), arka plan servisini başlatır ve tarayıcıyı açar.
+   macOS "geliştirici doğrulanamadı" derse dosyaya sağ tık → **Aç**.
+3. Pencereyi kapatınca uygulama ve arka plan servisi birlikte kapanır.
+
+> Outlook **masaüstü** ile gönderme/okuma sadece Windows'ta çalışır; Mac'te Microsoft 365 veya Outlook web kullanın.
+
 ### B) Linux sunucu / bulut (Docker)
 ```bash
 export APP_ANAHTAR=$(python3 -c "from cryptography.fernet import Fernet; print(Fernet.generate_key().decode())")
@@ -59,6 +68,8 @@ python worker.py            # arka plan servisi (ayrı pencerede, sürekli açı
 ```
 
 ## İlk ayarlar (yönetici)
+0. **Şirket adı**: `.streamlit/secrets.toml` içinde `FIRMA_ADI = "Şirketinizin Adı"` (veya aynı adlı ortam değişkeni).
+   Başlıkta ve toplu mail şablonlarındaki `{sirket}` alanında kullanılır. Ürün kodlarınız farklı biçimdeyse `URUN_KODU_DESENI` ile ayarlayın.
 1. **Yönetim → Ayarlar**
    - **Microsoft 365**: IT'den Azure'da bir uygulama kaydı isteyin → *Mail.Send* ve *Mail.Read* (Application)
      izinleri + admin onayı. Tenant ID, Client ID, Client Secret (**Value**) girilir. Bu tek seferliktir;

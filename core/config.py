@@ -33,7 +33,8 @@ os.makedirs(EK_KLASORU, exist_ok=True)
 
 DB_URL = ayar("DB_URL", "sqlite:///" + os.path.join(VERI_KLASORU, "satis.db"))
 ZAMAN_DILIMI = ayar("ZAMAN_DILIMI", "Europe/Istanbul")
-FIRMA_ADI = ayar("FIRMA_ADI", "Gökerplast")
+FIRMA_ADI = ayar("FIRMA_ADI", "")          # kendi şirketinizin adı (başlıkta ve şablonlardaki {sirket} alanında)
+URUN_KODU_DESENI = ayar("URUN_KODU_DESENI", r"[A-ZÇĞİÖŞÜ]{1,5}[-\s]?\d{2,}[A-Z0-9]*")   # sipariş metnindeki ürün kodu (ör. AB413, XYZ-1200)
 
 
 # Çalışan bölgeleri (profil): ekranlardaki saatler ve zamanlamalar bu saate göre

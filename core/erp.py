@@ -1,10 +1,10 @@
-"""ERP sipariş raporu aktarımı (Gökerplast "Ürün Sipariş Raporu" formatı).
+"""ERP sipariş raporu aktarımı ("Ürün Sipariş Raporu" formatı).
 
 Kaynak bugün Excel; ileride ERP veritabanından (ör. Logo SQL Server) aynı kolonlarla bir DataFrame çekilip
 `erp_aktar()` fonksiyonuna verilmesi yeterli — eşleştirme, gruplama ve güncelleme mantığı aynı kalır.
 
 Beklenen kolonlar (adları farklıysa KOLONLAR sözlüğünden eşlenir):
-  Sipariş No, Firma (GOKERPLAST TURKEY/EUROPE...), Cari Hesap, Ödeme Tipi, Müşteri Tipi, Sipariş Tarihi,
+  Sipariş No, Firma (şirket/şube adı, ör. TURKEY/EUROPE...), Cari Hesap, Ödeme Tipi, Müşteri Tipi, Sipariş Tarihi,
   Ürün Adı, Kullanıcı (satış temsilcisi), Teslimat Tipi, Miktar, Toplam Tutar, Para Birimi, Sipariş Durumu
 """
 import json
@@ -18,7 +18,7 @@ from sqlalchemy import select
 from .db import Kullanici, Mesaj, Musteri, Siparis, kaydet_islem
 from .dil import normalize_metin
 from .guvenlik import sifre_ozeti
-from .kisi import clean_company_name, firma_anahtari, tr_baslik
+from .kisi import URUN_KODU_RE, clean_company_name, firma_anahtari, tr_baslik
 
 KOLONLAR = {  # iç ad: olası Excel/SQL kolon adları
     "siparis_no": ["Sipariş No", "Siparis No", "SiparisNo", "FICHENO"],
@@ -234,7 +234,7 @@ def erp_aktar(s, t, eslesme, yapan_id, sahipligi_guncelle=True, ilerleme=None):
             if HIZMET_KALEMI.search(urun):
                 continue
             metin.append(f"{urun} ({adet:,} adet)".replace(",", ".") if adet else urun)
-            kod = re.search(r"\b(GP\s?\d+)", urun)
+            kod = re.search(URUN_KODU_RE, urun)
             if kod and adet:
                 kalemler[kod.group(1).replace(" ", "")] += adet
         tarih = ilk["tarih"].date().isoformat()

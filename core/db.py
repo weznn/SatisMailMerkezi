@@ -65,7 +65,7 @@ class MailHesabi(Base):
     imza_unvan: Mapped[str] = mapped_column(String(120), default="")
     imza_unvan_yabanci: Mapped[str] = mapped_column(String(120), default="")
     imza_telefon: Mapped[str] = mapped_column(String(60), default="")
-    imza_web: Mapped[str] = mapped_column(String(200), default="gokerplast.com.tr")
+    imza_web: Mapped[str] = mapped_column(String(200), default="")
     okuma_yontemi: Mapped[str] = mapped_column(String(20), default="")      # "" (gönderimle aynı) | outlook | web
     okuma_hata: Mapped[str] = mapped_column(Text, default="")         # son Outlook okuma hatası
     web_posta_url: Mapped[str] = mapped_column(String(300), default="https://outlook.office.com/mail/")
@@ -94,9 +94,9 @@ class Musteri(Base):
     web: Mapped[str] = mapped_column(String(300), default="")
     cc: Mapped[str] = mapped_column(Text, default="")                 # ; ile ayrılmış
     son_siparis: Mapped[str] = mapped_column(String(10), default="")  # ISO tarih
-    son_urunler: Mapped[str] = mapped_column(Text, default="[]")      # [["GP413", 1000], ...]
+    son_urunler: Mapped[str] = mapped_column(Text, default="[]")      # [["AB413", 1000], ...]
     etiket: Mapped[str] = mapped_column(String(200), default="")
-    kaynak_sirket: Mapped[str] = mapped_column(String(60), default="")    # GOKERPLAST TURKEY / EUROPE / UK / DRN ...
+    kaynak_sirket: Mapped[str] = mapped_column(String(60), default="")    # ERP'deki şirket/şube adı (ör. TURKEY / EUROPE / UK ...)
     cari_kodu: Mapped[str] = mapped_column(String(40), default="", index=True)   # ERP cari hesap kodu
     kategori: Mapped[str] = mapped_column(String(40), default="")         # CARİ HESAP / ADAY CARİ HESAP ...
     ek_epostalar: Mapped[str] = mapped_column(Text, default="")           # firmanın bilinen diğer adresleri (; ile)
@@ -272,7 +272,7 @@ class Siparis(Base):
     belge_no: Mapped[str] = mapped_column(String(80), default="")         # aynı sipariş iki kez aktarılmasın
     tutar: Mapped[float] = mapped_column(default=0.0)
     para_birimi: Mapped[str] = mapped_column(String(8), default="TRY")
-    urunler: Mapped[str] = mapped_column(Text, default="[]")              # [["GP413", 1000], ...]
+    urunler: Mapped[str] = mapped_column(Text, default="[]")              # [["AB413", 1000], ...]
     urun_metni: Mapped[str] = mapped_column(Text, default="")             # ham açıklama
     kaynak: Mapped[str] = mapped_column(String(20), default="elle")       # excel | erp | elle
     temsilci: Mapped[str] = mapped_column(String(120), default="")        # ERP'deki satış temsilcisi

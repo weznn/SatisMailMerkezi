@@ -112,18 +112,13 @@ COK_SATIRLI = {"giris_urunlu", "giris_urunsuz", "ana_metin", "kapanis", "urun_gr
 
 DIL_PAKETLERI = {
     "tr": {
-        "konu": "{firma} | Yeni dönem güvenlik mühürü ihtiyaçlarınız",
+        "konu": "{firma} | Yeni dönem ihtiyaçlarınız",
         "selam_erkek": "Merhaba {ad} Bey,", "selam_kadin": "Merhaba {ad} Hanım,", "selam_notr": "Merhaba {tam},",
         "selam_ilk_ad": "", "selam_ekip": "Merhaba {firma} Ekibi,", "selam_genel": "Merhaba,",
         "giris_urunlu": "Umarım her şey yolundadır.\n\n{son_tarih} tarihli {son_urun} siparişiniz için tekrar teşekkür ederiz. "
                         "Sizinle çalışmak bizim için her zaman büyük bir memnuniyet.",
-        "giris_urunsuz": "Umarım her şey yolundadır.\n\nGeçmiş dönemde Gökerplast'ı tercih ettiğiniz için tekrar teşekkür ederiz. "
-                         "Sizinle çalışmak bizim için her zaman büyük bir memnuniyet.",
-        "ana_metin": "Yeni dönem mühür ihtiyaçlarınızı planlıyorsanız, aynı ürünü logo baskısı ve seri numaralandırma dahil "
-                     "olmak üzere hızlıca hazırlayabilir; güncel fiyat ve termin bilgimizi aynı gün içerisinde paylaşabiliriz."
-                     "\n\nFarklı bir modele ihtiyacınız olması durumunda ise kayış, kablo, konteyner ve sayaç mühürleri başta "
-                     "olmak üzere diğer ürün gruplarımızla da memnuniyetle yardımcı olabiliriz."
-                     "\n\nİhtiyacınız olan model ve adedi bu e-postaya kısaca yazmanız yeterli; gerisini biz hallederiz.",
+        "giris_urunsuz": "Umarım her şey yolundadır.\n\nGeçmiş dönemde bizi tercih ettiğiniz için tekrar teşekkür ederiz. Sizinle çalışmak bizim için her zaman büyük bir memnuniyet.",
+        "ana_metin": "Yeni dönem ihtiyaçlarınızı planlıyorsanız, aynı ürünleri sizin için hızlıca hazırlayabilir; güncel fiyat ve termin bilgimizi aynı gün içerisinde paylaşabiliriz.\n\nFarklı bir ihtiyacınız olması durumunda da diğer ürün ve hizmetlerimizle memnuniyetle yardımcı olabiliriz.\n\nİhtiyacınızı ve adedi bu e-postaya kısaca yazmanız yeterli; gerisini biz hallederiz.",
         "kapanis": "Şimdiden iyi çalışmalar ve keyifli günler dilerim.",
         "ret_metni": "Bu e-postayı almak istemiyorsanız bu maile 'ÇIKAR' yazarak yanıtlayabilirsiniz.",
         "cikis_kelimesi": "ÇIKAR", "imza_unvan": "",
@@ -132,333 +127,212 @@ DIL_PAKETLERI = {
         "iki_kalip": "{a} ve {b}", "diger": "{a}, {b} ve diğer ürünleri içeren", "urun_gruplari": "",
     },
     "en": {
-        "konu": "{firma} | Your security seal needs for the coming period",
+        "konu": "{firma} | Your requirements for the coming period",
         "selam_erkek": "Dear Mr {soyad},", "selam_kadin": "Dear Ms {soyad},", "selam_notr": "Dear {tam},",
         "selam_ilk_ad": "Dear {ad},", "selam_ekip": "Dear {firma} Team,", "selam_genel": "Dear Sir or Madam,",
         "giris_urunlu": "I hope this email finds you well.\n\nThank you once again for your order of {son_urun}, dated {son_tarih}. "
                         "It is always a pleasure to work with you.",
-        "giris_urunsuz": "I hope this email finds you well.\n\nThank you once again for choosing Gökerplast in the past. "
-                         "It is always a pleasure to work with you.",
-        "ana_metin": "If you are planning your seal requirements for the coming period, we can quickly prepare the same product, "
-                     "including logo printing and serial numbering, and share our current pricing and lead time on the same day."
-                     "\n\nIf you need a different model, we would also be happy to help with our other product groups, "
-                     "including strap, cable, container and meter seals."
-                     "\n\nSimply reply to this email with the model and quantity you need, and we will take care of the rest.",
+        "giris_urunsuz": "I hope this email finds you well.\n\nThank you once again for working with us in the past. It is always a pleasure to work with you.",
+        "ana_metin": "If you are planning your requirements for the coming period, we can quickly prepare the same products for you and share our current pricing and lead time on the same day.\n\nIf you need something different, we would also be happy to help with the rest of our product and service range.\n\nSimply reply to this email with what you need and the quantity – we will take care of the rest.",
         "kapanis": "Thank you, and have a great day.\n\nBest regards,",
         "ret_metni": "If you would prefer not to receive these emails, simply reply with 'UNSUBSCRIBE'.",
         "cikis_kelimesi": "UNSUBSCRIBE", "imza_unvan": "",
         "aylar": "January,February,March,April,May,June,July,August,September,October,November,December",
         "tarih_kalip": "{g} {ay} {y}", "binlik": ",", "adet": "{n}", "grup": "{grup}",
         "iki_kalip": "{a} and {b}", "diger": "{a}, {b} and other items",
-        "urun_gruplari": "kayış mühürü=strap seals\nsayaç mühürü=meter seals\nplastik kablo mühürü=plastic cable seals\n"
-                         "alüminyum kablo mühürü=aluminium cable seals\nkonteyner mühürü=container seals\nvaril mühürü=drum seals\n"
-                         "asma kilit mühürü=padlock seals\nboncuk mühür=bead seals\ngüvenlik etiketi=security labels\n"
-                         "sabit mesafeli mühür=fixed-length seals\nkasa mühürü=box seals\nnumune şişesi=sample bottles\n"
-                         "mühür teli=sealing wire",
+        "urun_gruplari": "",
     },
     "de": {
-        "konu": "{firma} | Ihr Bedarf an Sicherheitsplomben für die kommende Zeit",
+        "konu": "{firma} | Ihr Bedarf für die kommende Zeit",
         "selam_erkek": "Sehr geehrter Herr {soyad},", "selam_kadin": "Sehr geehrte Frau {soyad},", "selam_notr": "Guten Tag {tam},",
         "selam_ilk_ad": "", "selam_ekip": "Sehr geehrtes {firma}-Team,", "selam_genel": "Sehr geehrte Damen und Herren,",
         "giris_urunlu": "ich hoffe, es geht Ihnen gut.\n\nVielen Dank nochmals für Ihre Bestellung vom {son_tarih}: {son_urun}. "
                         "Es ist uns immer eine große Freude, mit Ihnen zusammenzuarbeiten.",
-        "giris_urunsuz": "ich hoffe, es geht Ihnen gut.\n\nVielen Dank nochmals, dass Sie sich in der Vergangenheit für Gökerplast "
-                         "entschieden haben. Es ist uns immer eine große Freude, mit Ihnen zusammenzuarbeiten.",
-        "ana_metin": "Wenn Sie Ihren Plombenbedarf für die kommende Zeit planen, können wir dasselbe Produkt – einschließlich "
-                     "Logodruck und Seriennummerierung – kurzfristig vorbereiten und Ihnen aktuelle Preise und Lieferzeiten noch "
-                     "am selben Tag mitteilen.\n\nFalls Sie ein anderes Modell benötigen, helfen wir Ihnen auch gerne mit unseren "
-                     "weiteren Produktgruppen weiter, insbesondere Band-, Kabel-, Container- und Zählerplomben."
-                     "\n\nAntworten Sie einfach kurz auf diese E-Mail mit dem gewünschten Modell und der Menge – um alles Weitere "
-                     "kümmern wir uns.",
+        "giris_urunsuz": "ich hoffe, es geht Ihnen gut.\n\nVielen Dank nochmals für die bisherige Zusammenarbeit. Es ist uns immer eine Freude, mit Ihnen zu arbeiten.",
+        "ana_metin": "Falls Sie Ihren Bedarf für die kommende Zeit planen, können wir dieselben Produkte kurzfristig für Sie vorbereiten und Ihnen aktuelle Preise und Lieferzeiten noch am selben Tag mitteilen.\n\nWenn Sie etwas anderes benötigen, helfen wir Ihnen auch gerne mit unserem übrigen Produkt- und Leistungsangebot weiter.\n\nAntworten Sie einfach kurz auf diese E-Mail mit Ihrem Bedarf und der Menge – um alles Weitere kümmern wir uns.",
         "kapanis": "Wir freuen uns auf Ihre Rückmeldung.\n\nMit freundlichen Grüßen",
         "ret_metni": "Wenn Sie keine weiteren E-Mails von uns erhalten möchten, antworten Sie bitte mit „ABMELDEN“.",
         "cikis_kelimesi": "ABMELDEN", "imza_unvan": "",
         "aylar": "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember",
         "tarih_kalip": "{g}. {ay} {y}", "binlik": ".", "adet": "{n} Stück", "grup": "({grup})",
         "iki_kalip": "{a} und {b}", "diger": "{a}, {b} und weitere Artikel",
-        "urun_gruplari": "kayış mühürü=Bandplomben\nsayaç mühürü=Zählerplomben\nplastik kablo mühürü=Kunststoff-Kabelplomben\n"
-                         "alüminyum kablo mühürü=Aluminium-Kabelplomben\nkonteyner mühürü=Containerplomben\nvaril mühürü=Fassplomben\n"
-                         "asma kilit mühürü=Vorhängeschlossplomben\nboncuk mühür=Kugelplomben\ngüvenlik etiketi=Sicherheitsetiketten\n"
-                         "sabit mesafeli mühür=Plomben mit fester Länge\nkasa mühürü=Behälterplomben\nnumune şişesi=Probenflaschen\n"
-                         "mühür teli=Plombendraht",
+        "urun_gruplari": "",
     },
     "fr": {
-        "konu": "{firma} | Vos besoins en scellés de sécurité pour la période à venir",
+        "konu": "{firma} | Vos besoins pour la période à venir",
         "selam_erkek": "Bonjour Monsieur {soyad},", "selam_kadin": "Bonjour Madame {soyad},", "selam_notr": "Bonjour {tam},",
         "selam_ilk_ad": "", "selam_ekip": "Bonjour à l'équipe {firma},", "selam_genel": "Madame, Monsieur,",
         "giris_urunlu": "J'espère que vous allez bien.\n\nNous vous remercions encore pour votre commande du {son_tarih} : {son_urun}. "
                         "C'est toujours un plaisir de travailler avec vous.",
-        "giris_urunsuz": "J'espère que vous allez bien.\n\nNous vous remercions encore d'avoir choisi Gökerplast par le passé. "
-                         "C'est toujours un plaisir de travailler avec vous.",
-        "ana_metin": "Si vous planifiez vos besoins en scellés pour la période à venir, nous pouvons préparer rapidement le même "
-                     "produit, marquage de votre logo et numérotation séquentielle compris, et vous communiquer nos prix et délais "
-                     "actualisés dans la journée.\n\nSi vous avez besoin d'un autre modèle, nous serons également ravis de vous "
-                     "aider avec nos autres gammes, notamment les scellés à serrage, à câble, pour conteneurs et pour compteurs."
-                     "\n\nIl vous suffit de répondre à cet e-mail en indiquant le modèle et la quantité souhaités ; "
-                     "nous nous occupons du reste.",
+        "giris_urunsuz": "J'espère que vous allez bien.\n\nNous vous remercions encore pour votre confiance passée. C'est toujours un plaisir de travailler avec vous.",
+        "ana_metin": "Si vous planifiez vos besoins pour la période à venir, nous pouvons rapidement préparer les mêmes produits et vous communiquer nos prix et délais actuels le jour même.\n\nSi vous avez besoin d'autre chose, nous serons également ravis de vous aider avec le reste de notre gamme de produits et services.\n\nIl vous suffit de répondre à cet e-mail en indiquant votre besoin et la quantité – nous nous occupons du reste.",
         "kapanis": "Dans l'attente de votre retour, je vous souhaite une excellente journée.\n\nCordialement,",
         "ret_metni": "Si vous ne souhaitez plus recevoir nos e-mails, répondez simplement « DÉSINSCRIRE ».",
         "cikis_kelimesi": "DÉSINSCRIRE", "imza_unvan": "",
         "aylar": "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre",
         "tarih_kalip": "{g} {ay} {y}", "binlik": " ", "adet": "{n} pièces", "grup": "({grup})",
         "iki_kalip": "{a} et {b}", "diger": "{a}, {b} et d'autres articles",
-        "urun_gruplari": "kayış mühürü=scellés à serrage\nsayaç mühürü=scellés pour compteurs\nplastik kablo mühürü=scellés à câble "
-                         "plastique\nalüminyum kablo mühürü=scellés à câble aluminium\nkonteyner mühürü=scellés pour conteneurs\n"
-                         "varil mühürü=scellés pour fûts\nasma kilit mühürü=scellés cadenas\nboncuk mühür=scellés à bille\n"
-                         "güvenlik etiketi=étiquettes de sécurité\nsabit mesafeli mühür=scellés à longueur fixe\n"
-                         "kasa mühürü=scellés pour caisses\nnumune şişesi=flacons d'échantillon\nmühür teli=fil à plomber",
+        "urun_gruplari": "",
     },
     "es": {
-        "konu": "{firma} | Sus necesidades de precintos de seguridad para el próximo periodo",
+        "konu": "{firma} | Sus necesidades para el próximo período",
         "selam_erkek": "Estimado Sr. {soyad}:", "selam_kadin": "Estimada Sra. {soyad}:", "selam_notr": "Estimado/a {tam}:",
         "selam_ilk_ad": "", "selam_ekip": "Estimado equipo de {firma}:", "selam_genel": "Estimados señores:",
         "giris_urunlu": "Esperamos que todo vaya muy bien.\n\nLe agradecemos nuevamente su pedido del {son_tarih}: {son_urun}. "
                         "Siempre es un placer trabajar con ustedes.",
-        "giris_urunsuz": "Esperamos que todo vaya muy bien.\n\nLe agradecemos nuevamente haber confiado en Gökerplast. "
-                         "Siempre es un placer trabajar con ustedes.",
-        "ana_metin": "Si está planificando sus necesidades de precintos para el próximo periodo, podemos preparar rápidamente el "
-                     "mismo producto, incluida la impresión de su logotipo y la numeración correlativa, y enviarle nuestros precios "
-                     "y plazos de entrega actualizados el mismo día.\n\nSi necesita un modelo diferente, también estaremos encantados "
-                     "de ayudarle con nuestras otras líneas de producto, como precintos de banda, de cable, para contenedores y "
-                     "para contadores.\n\nBasta con responder a este correo indicando el modelo y la cantidad que necesita; "
-                     "nosotros nos encargamos del resto.",
+        "giris_urunsuz": "Esperamos que todo vaya muy bien.\n\nLe agradecemos nuevamente la confianza depositada en nosotros. Siempre es un placer trabajar con usted.",
+        "ana_metin": "Si está planificando sus necesidades para el próximo período, podemos preparar rápidamente los mismos productos y enviarle nuestros precios y plazos actualizados el mismo día.\n\nSi necesita algo diferente, también estaremos encantados de ayudarle con el resto de nuestra gama de productos y servicios.\n\nBasta con responder a este correo indicando lo que necesita y la cantidad; nosotros nos encargamos del resto.",
         "kapanis": "Quedamos a la espera de sus noticias.\n\nUn cordial saludo,",
         "ret_metni": "Si prefiere no recibir más correos nuestros, responda simplemente con «BAJA».",
         "cikis_kelimesi": "BAJA", "imza_unvan": "",
         "aylar": "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre",
         "tarih_kalip": "{g} de {ay} de {y}", "binlik": ".", "adet": "{n} uds.", "grup": "({grup})",
         "iki_kalip": "{a} y {b}", "diger": "{a}, {b} y otros artículos",
-        "urun_gruplari": "kayış mühürü=precintos de banda\nsayaç mühürü=precintos para contadores\nplastik kablo mühürü=precintos "
-                         "de cable plástico\nalüminyum kablo mühürü=precintos de cable de aluminio\nkonteyner mühürü=precintos para "
-                         "contenedores\nvaril mühürü=precintos para bidones\nasma kilit mühürü=precintos tipo candado\n"
-                         "boncuk mühür=precintos de bola\ngüvenlik etiketi=etiquetas de seguridad\nsabit mesafeli mühür=precintos "
-                         "de longitud fija\nkasa mühürü=precintos para cajas\nnumune şişesi=frascos de muestra\n"
-                         "mühür teli=alambre para precintar",
+        "urun_gruplari": "",
     },
     "it": {
-        "konu": "{firma} | Il vostro fabbisogno di sigilli di sicurezza per il prossimo periodo",
+        "konu": "{firma} | Le vostre esigenze per il prossimo periodo",
         "selam_erkek": "Gentile Sig. {soyad},", "selam_kadin": "Gentile Sig.ra {soyad},", "selam_notr": "Gentile {tam},",
         "selam_ilk_ad": "", "selam_ekip": "Gentile team {firma},", "selam_genel": "Gentili Signori,",
         "giris_urunlu": "spero che stiate bene.\n\nVi ringraziamo ancora per il vostro ordine del {son_tarih}: {son_urun}. "
                         "È sempre un piacere lavorare con voi.",
-        "giris_urunsuz": "spero che stiate bene.\n\nVi ringraziamo ancora per aver scelto Gökerplast in passato. "
-                         "È sempre un piacere lavorare con voi.",
-        "ana_metin": "Se state pianificando il fabbisogno di sigilli per il prossimo periodo, possiamo preparare rapidamente lo "
-                     "stesso prodotto, inclusi stampa del logo e numerazione progressiva, e comunicarvi prezzi e tempi di consegna "
-                     "aggiornati in giornata.\n\nSe avete bisogno di un modello diverso, saremo lieti di aiutarvi anche con le "
-                     "nostre altre linee di prodotto, tra cui sigilli a fascetta, a cavo, per container e per contatori."
-                     "\n\nÈ sufficiente rispondere a questa e-mail indicando modello e quantità: al resto pensiamo noi.",
+        "giris_urunsuz": "spero che stiate bene.\n\nVi ringraziamo ancora per la fiducia accordataci in passato. È sempre un piacere lavorare con voi.",
+        "ana_metin": "Se state pianificando le vostre esigenze per il prossimo periodo, possiamo preparare rapidamente gli stessi prodotti e comunicarvi prezzi e tempi di consegna aggiornati in giornata.\n\nSe avete bisogno di qualcosa di diverso, saremo lieti di aiutarvi anche con il resto della nostra gamma di prodotti e servizi.\n\nÈ sufficiente rispondere a questa e-mail indicando la vostra esigenza e la quantità: al resto pensiamo noi.",
         "kapanis": "Restiamo in attesa di un vostro riscontro.\n\nCordiali saluti,",
         "ret_metni": "Se non desiderate ricevere altre e-mail, rispondete semplicemente «CANCELLAMI».",
         "cikis_kelimesi": "CANCELLAMI", "imza_unvan": "",
         "aylar": "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre",
         "tarih_kalip": "{g} {ay} {y}", "binlik": ".", "adet": "{n} pz", "grup": "({grup})",
         "iki_kalip": "{a} e {b}", "diger": "{a}, {b} e altri articoli",
-        "urun_gruplari": "kayış mühürü=sigilli a fascetta\nsayaç mühürü=sigilli per contatori\nplastik kablo mühürü=sigilli a cavo "
-                         "in plastica\nalüminyum kablo mühürü=sigilli a cavo in alluminio\nkonteyner mühürü=sigilli per container\n"
-                         "varil mühürü=sigilli per fusti\nasma kilit mühürü=sigilli a lucchetto\nboncuk mühür=sigilli a sfera\n"
-                         "güvenlik etiketi=etichette di sicurezza\nsabit mesafeli mühür=sigilli a lunghezza fissa\n"
-                         "kasa mühürü=sigilli per casse\nnumune şişesi=flaconi per campioni\nmühür teli=filo per sigilli",
+        "urun_gruplari": "",
     },
     "pt": {
-        "konu": "{firma} | As suas necessidades de selos de segurança para o próximo período",
+        "konu": "{firma} | As suas necessidades para o próximo período",
         "selam_erkek": "Caro Sr. {soyad},", "selam_kadin": "Cara Sra. {soyad},", "selam_notr": "Caro(a) {tam},",
         "selam_ilk_ad": "", "selam_ekip": "Cara equipa {firma},", "selam_genel": "Exmos. Senhores,",
         "giris_urunlu": "Esperamos que esteja tudo bem.\n\nAgradecemos mais uma vez a sua encomenda de {son_tarih}: {son_urun}. "
                         "É sempre um prazer trabalhar convosco.",
-        "giris_urunsuz": "Esperamos que esteja tudo bem.\n\nAgradecemos mais uma vez a confiança depositada na Gökerplast. "
-                         "É sempre um prazer trabalhar convosco.",
-        "ana_metin": "Se está a planear as suas necessidades de selos para o próximo período, podemos preparar rapidamente o mesmo "
-                     "produto, incluindo impressão do logótipo e numeração sequencial, e enviar-lhe os preços e prazos de entrega "
-                     "atualizados no próprio dia.\n\nSe precisar de um modelo diferente, teremos também todo o gosto em ajudar com "
-                     "as nossas outras linhas de produtos, como selos de cinta, de cabo, para contentores e para contadores."
-                     "\n\nBasta responder a este e-mail com o modelo e a quantidade pretendidos; nós tratamos do resto.",
+        "giris_urunsuz": "Esperamos que esteja tudo bem.\n\nAgradecemos mais uma vez a confiança que depositou em nós. É sempre um prazer trabalhar consigo.",
+        "ana_metin": "Se estiver a planear as suas necessidades para o próximo período, podemos preparar rapidamente os mesmos produtos e enviar-lhe os nossos preços e prazos atualizados no mesmo dia.\n\nSe precisar de algo diferente, teremos também todo o gosto em ajudar com o resto da nossa gama de produtos e serviços.\n\nBasta responder a este e-mail com aquilo de que precisa e a quantidade – nós tratamos do resto.",
         "kapanis": "Ficamos a aguardar o seu contacto.\n\nCom os melhores cumprimentos,",
         "ret_metni": "Se preferir não receber mais e-mails nossos, responda simplesmente «CANCELAR SUBSCRIÇÃO».",
         "cikis_kelimesi": "CANCELAR SUBSCRIÇÃO", "imza_unvan": "",
         "aylar": "janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro",
         "tarih_kalip": "{g} de {ay} de {y}", "binlik": ".", "adet": "{n} un.", "grup": "({grup})",
         "iki_kalip": "{a} e {b}", "diger": "{a}, {b} e outros artigos",
-        "urun_gruplari": "kayış mühürü=selos de cinta\nsayaç mühürü=selos para contadores\nplastik kablo mühürü=selos de cabo "
-                         "plástico\nalüminyum kablo mühürü=selos de cabo de alumínio\nkonteyner mühürü=selos para contentores\n"
-                         "varil mühürü=selos para tambores\nasma kilit mühürü=selos tipo cadeado\nboncuk mühür=selos de esfera\n"
-                         "güvenlik etiketi=etiquetas de segurança\nsabit mesafeli mühür=selos de comprimento fixo\n"
-                         "kasa mühürü=selos para caixas\nnumune şişesi=frascos de amostra\nmühür teli=arame para selagem",
+        "urun_gruplari": "",
     },
     "nl": {
-        "konu": "{firma} | Uw behoefte aan veiligheidszegels voor de komende periode",
+        "konu": "{firma} | Uw behoefte voor de komende periode",
         "selam_erkek": "Geachte heer {soyad},", "selam_kadin": "Geachte mevrouw {soyad},", "selam_notr": "Beste {tam},",
         "selam_ilk_ad": "", "selam_ekip": "Beste {firma}-team,", "selam_genel": "Geachte heer/mevrouw,",
         "giris_urunlu": "Ik hoop dat alles goed met u gaat.\n\nNogmaals hartelijk dank voor uw bestelling van {son_tarih}: {son_urun}. "
                         "Het is altijd een genoegen om met u samen te werken.",
-        "giris_urunsuz": "Ik hoop dat alles goed met u gaat.\n\nNogmaals hartelijk dank dat u in het verleden voor Gökerplast hebt "
-                         "gekozen. Het is altijd een genoegen om met u samen te werken.",
-        "ana_metin": "Als u uw behoefte aan zegels voor de komende periode plant, kunnen wij hetzelfde product – inclusief "
-                     "logobedrukking en serienummering – snel voor u klaarzetten en u nog dezelfde dag onze actuele prijzen en "
-                     "levertijden doorgeven.\n\nHeeft u een ander model nodig? Dan helpen wij u ook graag met onze andere "
-                     "productgroepen, zoals band-, kabel-, container- en meterzegels.\n\nStuur ons gewoon een korte reactie op "
-                     "deze e-mail met het gewenste model en aantal; wij regelen de rest.",
+        "giris_urunsuz": "Ik hoop dat alles goed met u gaat.\n\nNogmaals hartelijk dank voor de prettige samenwerking in het verleden. Het is altijd een genoegen om met u samen te werken.",
+        "ana_metin": "Als u uw behoefte voor de komende periode aan het plannen bent, kunnen wij dezelfde producten snel voor u klaarzetten en u onze actuele prijzen en levertijden nog dezelfde dag doorgeven.\n\nHeeft u iets anders nodig, dan helpen wij u ook graag verder met de rest van ons assortiment producten en diensten.\n\nBeantwoord deze e-mail gewoon kort met wat u nodig heeft en de hoeveelheid – wij regelen de rest.",
         "kapanis": "Wij kijken uit naar uw reactie.\n\nMet vriendelijke groet,",
         "ret_metni": "Wilt u geen e-mails meer van ons ontvangen? Antwoord dan met 'AFMELDEN'.",
         "cikis_kelimesi": "AFMELDEN", "imza_unvan": "",
         "aylar": "januari,februari,maart,april,mei,juni,juli,augustus,september,oktober,november,december",
         "tarih_kalip": "{g} {ay} {y}", "binlik": ".", "adet": "{n} st.", "grup": "({grup})",
         "iki_kalip": "{a} en {b}", "diger": "{a}, {b} en andere artikelen",
-        "urun_gruplari": "kayış mühürü=bandzegels\nsayaç mühürü=meterzegels\nplastik kablo mühürü=kunststof kabelzegels\n"
-                         "alüminyum kablo mühürü=aluminium kabelzegels\nkonteyner mühürü=containerzegels\nvaril mühürü=vatzegels\n"
-                         "asma kilit mühürü=hangslotzegels\nboncuk mühür=kogelzegels\ngüvenlik etiketi=veiligheidsetiketten\n"
-                         "sabit mesafeli mühür=zegels met vaste lengte\nkasa mühürü=kratzegels\nnumune şişesi=monsterflesjes\n"
-                         "mühür teli=verzegeldraad",
+        "urun_gruplari": "",
     },
     "pl": {
-        "konu": "{firma} | Zapotrzebowanie na plomby zabezpieczające w nadchodzącym okresie",
+        "konu": "{firma} | Państwa potrzeby na nadchodzący okres",
         "selam_erkek": "Szanowny Panie,", "selam_kadin": "Szanowna Pani,", "selam_notr": "Dzień dobry,",
         "selam_ilk_ad": "", "selam_ekip": "Szanowni Państwo,", "selam_genel": "Szanowni Państwo,",
         "giris_urunlu": "Mam nadzieję, że wszystko u Państwa w porządku.\n\nJeszcze raz dziękujemy za zamówienie z dnia "
                         "{son_tarih}: {son_urun}. Współpraca z Państwem to dla nas zawsze przyjemność.",
-        "giris_urunsuz": "Mam nadzieję, że wszystko u Państwa w porządku.\n\nJeszcze raz dziękujemy, że w przeszłości wybrali "
-                         "Państwo firmę Gökerplast. Współpraca z Państwem to dla nas zawsze przyjemność.",
-        "ana_metin": "Jeżeli planują Państwo zapotrzebowanie na plomby na nadchodzący okres, możemy szybko przygotować ten sam "
-                     "produkt – wraz z nadrukiem logo i numeracją seryjną – oraz jeszcze tego samego dnia przesłać aktualne ceny "
-                     "i terminy realizacji.\n\nJeśli potrzebują Państwo innego modelu, chętnie pomożemy również w zakresie "
-                     "pozostałych grup produktów, m.in. plomb paskowych, linkowych, kontenerowych i do liczników."
-                     "\n\nWystarczy krótko odpowiedzieć na tę wiadomość, podając model i ilość – resztą zajmiemy się my.",
+        "giris_urunsuz": "Mam nadzieję, że wszystko u Państwa w porządku.\n\nJeszcze raz dziękujemy za dotychczasową współpracę. Współpraca z Państwem to dla nas zawsze przyjemność.",
+        "ana_metin": "Jeśli planują Państwo zapotrzebowanie na nadchodzący okres, możemy szybko przygotować te same produkty i jeszcze tego samego dnia przesłać aktualne ceny oraz terminy realizacji.\n\nJeśli potrzebują Państwo czegoś innego, chętnie pomożemy również w zakresie pozostałej oferty naszych produktów i usług.\n\nWystarczy krótko odpowiedzieć na tę wiadomość, podając potrzebny produkt i ilość – resztą zajmiemy się my.",
         "kapanis": "Czekamy na Państwa odpowiedź.\n\nZ poważaniem,",
         "ret_metni": "Jeśli nie chcą Państwo otrzymywać od nas wiadomości, prosimy odpowiedzieć słowem „WYPISZ”.",
         "cikis_kelimesi": "WYPISZ", "imza_unvan": "",
         "aylar": "stycznia,lutego,marca,kwietnia,maja,czerwca,lipca,sierpnia,września,października,listopada,grudnia",
         "tarih_kalip": "{g} {ay} {y} r.", "binlik": " ", "adet": "{n} szt.", "grup": "({grup})",
         "iki_kalip": "{a} i {b}", "diger": "{a}, {b} i inne produkty",
-        "urun_gruplari": "kayış mühürü=plomby paskowe\nsayaç mühürü=plomby do liczników\nplastik kablo mühürü=plomby linkowe "
-                         "plastikowe\nalüminyum kablo mühürü=plomby linkowe aluminiowe\nkonteyner mühürü=plomby kontenerowe\n"
-                         "varil mühürü=plomby do beczek\nasma kilit mühürü=plomby kłódkowe\nboncuk mühür=plomby kulkowe\n"
-                         "güvenlik etiketi=etykiety zabezpieczające\nsabit mesafeli mühür=plomby o stałej długości\n"
-                         "kasa mühürü=plomby do skrzynek\nnumune şişesi=butelki na próbki\nmühür teli=drut do plombowania",
+        "urun_gruplari": "",
     },
     "ro": {
-        "konu": "{firma} | Necesarul dumneavoastră de sigilii de securitate pentru perioada următoare",
+        "konu": "{firma} | Necesitățile dumneavoastră pentru perioada următoare",
         "selam_erkek": "Stimate domnule {soyad},", "selam_kadin": "Stimată doamnă {soyad},", "selam_notr": "Bună ziua, {tam},",
         "selam_ilk_ad": "", "selam_ekip": "Stimată echipă {firma},", "selam_genel": "Stimate doamne și stimați domni,",
         "giris_urunlu": "Sper că sunteți bine.\n\nVă mulțumim încă o dată pentru comanda din {son_tarih}: {son_urun}. "
                         "Este întotdeauna o plăcere să colaborăm cu dumneavoastră.",
-        "giris_urunsuz": "Sper că sunteți bine.\n\nVă mulțumim încă o dată pentru că ați ales Gökerplast în trecut. "
-                         "Este întotdeauna o plăcere să colaborăm cu dumneavoastră.",
-        "ana_metin": "Dacă vă planificați necesarul de sigilii pentru perioada următoare, putem pregăti rapid același produs, "
-                     "inclusiv imprimarea logoului și numerotarea serială, și vă putem transmite prețurile și termenele de livrare "
-                     "actualizate în aceeași zi.\n\nDacă aveți nevoie de un alt model, vă stăm la dispoziție și cu celelalte game "
-                     "de produse, printre care sigilii cu bandă, cu cablu, pentru containere și pentru contoare."
-                     "\n\nEste suficient să răspundeți la acest e-mail cu modelul și cantitatea dorite; de restul ne ocupăm noi.",
+        "giris_urunsuz": "Sper că sunteți bine.\n\nVă mulțumim încă o dată pentru colaborarea din trecut. Este întotdeauna o plăcere să lucrăm cu dumneavoastră.",
+        "ana_metin": "Dacă vă planificați necesarul pentru perioada următoare, putem pregăti rapid aceleași produse și vă putem comunica prețurile și termenele de livrare actuale în aceeași zi.\n\nDacă aveți nevoie de altceva, vă ajutăm cu plăcere și cu restul gamei noastre de produse și servicii.\n\nEste suficient să răspundeți la acest e-mail precizând ce vă trebuie și cantitatea – de restul ne ocupăm noi.",
         "kapanis": "Așteptăm cu interes răspunsul dumneavoastră.\n\nCu stimă,",
         "ret_metni": "Dacă nu mai doriți să primiți e-mailuri de la noi, răspundeți simplu cu „DEZABONARE”.",
         "cikis_kelimesi": "DEZABONARE", "imza_unvan": "",
         "aylar": "ianuarie,februarie,martie,aprilie,mai,iunie,iulie,august,septembrie,octombrie,noiembrie,decembrie",
         "tarih_kalip": "{g} {ay} {y}", "binlik": ".", "adet": "{n} buc.", "grup": "({grup})",
         "iki_kalip": "{a} și {b}", "diger": "{a}, {b} și alte produse",
-        "urun_gruplari": "kayış mühürü=sigilii cu bandă\nsayaç mühürü=sigilii pentru contoare\nplastik kablo mühürü=sigilii cu "
-                         "cablu din plastic\nalüminyum kablo mühürü=sigilii cu cablu din aluminiu\nkonteyner mühürü=sigilii pentru "
-                         "containere\nvaril mühürü=sigilii pentru butoaie\nasma kilit mühürü=sigilii tip lacăt\nboncuk mühür=sigilii "
-                         "cu bilă\ngüvenlik etiketi=etichete de securitate\nsabit mesafeli mühür=sigilii cu lungime fixă\n"
-                         "kasa mühürü=sigilii pentru lăzi\nnumune şişesi=flacoane pentru probe\nmühür teli=sârmă de sigilare",
+        "urun_gruplari": "",
     },
     "ru": {
-        "konu": "{firma} | Ваша потребность в пломбах на предстоящий период",
+        "konu": "{firma} | Ваши потребности на ближайший период",
         "selam_erkek": "Уважаемый господин {soyad}!", "selam_kadin": "Уважаемая госпожа {soyad}!", "selam_notr": "Добрый день, {tam}!",
         "selam_ilk_ad": "", "selam_ekip": "Уважаемые коллеги из {firma}!", "selam_genel": "Уважаемые коллеги!",
         "giris_urunlu": "Надеемся, у Вас всё хорошо.\n\nЕщё раз благодарим Вас за заказ от {son_tarih}: {son_urun}. "
                         "Сотрудничать с Вами — всегда большое удовольствие.",
-        "giris_urunsuz": "Надеемся, у Вас всё хорошо.\n\nЕщё раз благодарим Вас за то, что ранее Вы выбрали Gökerplast. "
-                         "Сотрудничать с Вами — всегда большое удовольствие.",
-        "ana_metin": "Если Вы планируете потребность в пломбах на предстоящий период, мы можем оперативно подготовить ту же "
-                     "продукцию — с нанесением логотипа и серийной нумерацией — и в тот же день сообщить актуальные цены и сроки "
-                     "поставки.\n\nЕсли Вам нужна другая модель, мы с удовольствием поможем и с другими группами продукции: "
-                     "пломбами-стяжками, тросовыми, контейнерными пломбами и пломбами для счётчиков."
-                     "\n\nПросто ответьте на это письмо, указав нужную модель и количество, — остальное мы возьмём на себя.",
+        "giris_urunsuz": "Надеемся, у Вас всё хорошо.\n\nЕщё раз благодарим Вас за сотрудничество в прошлом. Работать с Вами — всегда большое удовольствие.",
+        "ana_metin": "Если Вы планируете потребности на ближайший период, мы можем быстро подготовить для Вас те же продукты и в тот же день сообщить актуальные цены и сроки поставки.\n\nЕсли Вам нужно что-то другое, мы также с удовольствием поможем с остальным ассортиментом наших продуктов и услуг.\n\nПросто ответьте на это письмо, указав, что Вам нужно и в каком количестве, — остальное мы возьмём на себя.",
         "kapanis": "Будем рады Вашему ответу.\n\nС уважением,",
         "ret_metni": "Если Вы не хотите получать от нас письма, просто ответьте словом «ОТПИСАТЬСЯ».",
         "cikis_kelimesi": "ОТПИСАТЬСЯ", "imza_unvan": "",
         "aylar": "января,февраля,марта,апреля,мая,июня,июля,августа,сентября,октября,ноября,декабря",
         "tarih_kalip": "{g} {ay} {y} г.", "binlik": " ", "adet": "{n} шт.", "grup": "({grup})",
         "iki_kalip": "{a} и {b}", "diger": "{a}, {b} и другие позиции",
-        "urun_gruplari": "kayış mühürü=пломбы-стяжки\nsayaç mühürü=пломбы для счётчиков\nplastik kablo mühürü=пластиковые тросовые "
-                         "пломбы\nalüminyum kablo mühürü=алюминиевые тросовые пломбы\nkonteyner mühürü=контейнерные пломбы\n"
-                         "varil mühürü=пломбы для бочек\nasma kilit mühürü=навесные пломбы\nboncuk mühür=шариковые пломбы\n"
-                         "güvenlik etiketi=пломбировочные наклейки\nsabit mesafeli mühür=пломбы фиксированной длины\n"
-                         "kasa mühürü=пломбы для ящиков\nnumune şişesi=флаконы для проб\nmühür teli=пломбировочная проволока",
+        "urun_gruplari": "",
     },
     "uk": {
-        "konu": "{firma} | Ваша потреба в пломбах на наступний період",
+        "konu": "{firma} | Ваші потреби на найближчий період",
         "selam_erkek": "Шановний пане {soyad}!", "selam_kadin": "Шановна пані {soyad}!", "selam_notr": "Добрий день, {tam}!",
         "selam_ilk_ad": "", "selam_ekip": "Шановні колеги з {firma}!", "selam_genel": "Шановні колеги!",
         "giris_urunlu": "Сподіваємося, у Вас усе добре.\n\nЩе раз дякуємо Вам за замовлення від {son_tarih}: {son_urun}. "
                         "Співпрацювати з Вами — завжди велике задоволення.",
-        "giris_urunsuz": "Сподіваємося, у Вас усе добре.\n\nЩе раз дякуємо, що раніше Ви обрали Gökerplast. "
-                         "Співпрацювати з Вами — завжди велике задоволення.",
-        "ana_metin": "Якщо Ви плануєте потребу в пломбах на наступний період, ми можемо оперативно підготувати той самий продукт — "
-                     "із нанесенням логотипа та серійною нумерацією — і того ж дня повідомити актуальні ціни та терміни поставки."
-                     "\n\nЯкщо Вам потрібна інша модель, ми з радістю допоможемо й з іншими групами продукції: пломбами-стяжками, "
-                     "тросовими, контейнерними пломбами та пломбами для лічильників.\n\nПросто дайте відповідь на цей лист, "
-                     "вказавши потрібну модель і кількість, — решту ми візьмемо на себе.",
+        "giris_urunsuz": "Сподіваємося, у Вас усе добре.\n\nЩе раз дякуємо Вам за співпрацю в минулому. Працювати з Вами — завжди велике задоволення.",
+        "ana_metin": "Якщо Ви плануєте потреби на найближчий період, ми можемо швидко підготувати для Вас ті самі продукти й того ж дня повідомити актуальні ціни та терміни постачання.\n\nЯкщо Вам потрібно щось інше, ми також із задоволенням допоможемо з рештою нашого асортименту продуктів і послуг.\n\nПросто дайте відповідь на цей лист, зазначивши, що Вам потрібно і в якій кількості, — решту ми візьмемо на себе.",
         "kapanis": "Будемо раді Вашій відповіді.\n\nЗ повагою,",
         "ret_metni": "Якщо Ви не бажаєте отримувати від нас листи, просто дайте відповідь словом «ВІДПИСАТИСЯ».",
         "cikis_kelimesi": "ВІДПИСАТИСЯ", "imza_unvan": "",
         "aylar": "січня,лютого,березня,квітня,травня,червня,липня,серпня,вересня,жовтня,листопада,грудня",
         "tarih_kalip": "{g} {ay} {y} р.", "binlik": " ", "adet": "{n} шт.", "grup": "({grup})",
         "iki_kalip": "{a} та {b}", "diger": "{a}, {b} та інші позиції",
-        "urun_gruplari": "kayış mühürü=пломби-стяжки\nsayaç mühürü=пломби для лічильників\nplastik kablo mühürü=пластикові тросові "
-                         "пломби\nalüminyum kablo mühürü=алюмінієві тросові пломби\nkonteyner mühürü=контейнерні пломби\n"
-                         "varil mühürü=пломби для бочок\nasma kilit mühürü=навісні пломби\nboncuk mühür=кулькові пломби\n"
-                         "güvenlik etiketi=пломбувальні наклейки\nsabit mesafeli mühür=пломби фіксованої довжини\n"
-                         "kasa mühürü=пломби для ящиків\nnumune şişesi=флакони для проб\nmühür teli=пломбувальний дріт",
+        "urun_gruplari": "",
     },
     "ar": {
-        "konu": "{firma} | احتياجاتكم من أختام الأمان للفترة القادمة",
+        "konu": "{firma} | احتياجاتكم للفترة القادمة",
         "selam_erkek": "السيد {soyad} المحترم،", "selam_kadin": "السيدة {soyad} المحترمة،", "selam_notr": "عزيزي/عزيزتي {tam}،",
         "selam_ilk_ad": "", "selam_ekip": "فريق {firma} المحترم،", "selam_genel": "السادة المحترمون،",
         "giris_urunlu": "تحية طيبة وبعد،\n\nنود أن نشكركم مجدداً على طلبيتكم بتاريخ {son_tarih}: {son_urun}. "
                         "ويسعدنا دائماً التعاون معكم.",
-        "giris_urunsuz": "تحية طيبة وبعد،\n\nنود أن نشكركم مجدداً على اختياركم Gökerplast في الفترة الماضية. "
-                         "ويسعدنا دائماً التعاون معكم.",
-        "ana_metin": "إذا كنتم تخططون لاحتياجاتكم من الأختام للفترة القادمة، يمكننا تجهيز المنتج نفسه بسرعة، بما في ذلك طباعة "
-                     "الشعار والترقيم التسلسلي، وإرسال الأسعار ومواعيد التسليم المحدّثة في اليوم نفسه."
-                     "\n\nوإذا كنتم بحاجة إلى طراز مختلف، يسعدنا أيضاً مساعدتكم من خلال مجموعات منتجاتنا الأخرى، ومنها الأختام "
-                     "الشريطية وأختام الكابل وأختام الحاويات وأختام العدادات."
-                     "\n\nيكفي الرد على هذه الرسالة بذكر الطراز والكمية المطلوبة، ونحن نتولى الباقي.",
+        "giris_urunsuz": "تحية طيبة وبعد،\n\nنود أن نشكركم مجدداً على تعاونكم معنا في الفترة الماضية. يسعدنا دائماً العمل معكم.",
+        "ana_metin": "إذا كنتم تخططون لاحتياجاتكم للفترة القادمة، يمكننا تجهيز المنتجات نفسها لكم بسرعة وإرسال أسعارنا ومواعيد التسليم الحالية في اليوم نفسه.\n\nوإذا كنتم بحاجة إلى شيء مختلف، يسعدنا أيضاً مساعدتكم من خلال بقية منتجاتنا وخدماتنا.\n\nيكفي أن تردوا على هذه الرسالة بذكر ما تحتاجونه والكمية، ونحن نتولى الباقي.",
         "kapanis": "بانتظار ردكم الكريم.\n\nمع خالص التحية،",
         "ret_metni": "إذا كنتم لا ترغبون في تلقي رسائلنا، يرجى الرد بعبارة «إلغاء الاشتراك».",
         "cikis_kelimesi": "إلغاء الاشتراك", "imza_unvan": "",
         "aylar": "يناير,فبراير,مارس,أبريل,مايو,يونيو,يوليو,أغسطس,سبتمبر,أكتوبر,نوفمبر,ديسمبر",
         "tarih_kalip": "{g} {ay} {y}", "binlik": ",", "adet": "{n} قطعة", "grup": "({grup})",
         "iki_kalip": "{a} و{b}", "diger": "{a}، {b} ومنتجات أخرى",
-        "urun_gruplari": "kayış mühürü=أختام شريطية\nsayaç mühürü=أختام العدادات\nplastik kablo mühürü=أختام كابل بلاستيكية\n"
-                         "alüminyum kablo mühürü=أختام كابل ألومنيوم\nkonteyner mühürü=أختام الحاويات\nvaril mühürü=أختام البراميل\n"
-                         "asma kilit mühürü=أختام على شكل قفل\nboncuk mühür=أختام كروية\ngüvenlik etiketi=ملصقات أمان\n"
-                         "sabit mesafeli mühür=أختام بطول ثابت\nkasa mühürü=أختام الصناديق\nnumune şişesi=قوارير العينات\n"
-                         "mühür teli=سلك الختم",
+        "urun_gruplari": "",
     },
     "az": {
-        "konu": "{firma} | Yeni dövr üçün təhlükəsizlik möhürü ehtiyaclarınız",
+        "konu": "{firma} | Yeni dövr üçün ehtiyaclarınız",
         "selam_erkek": "Hörmətli {ad} bəy,", "selam_kadin": "Hörmətli {ad} xanım,", "selam_notr": "Hörmətli {tam},",
         "selam_ilk_ad": "", "selam_ekip": "Hörmətli {firma} komandası,", "selam_genel": "Hörmətli tərəfdaşımız,",
         "giris_urunlu": "Ümid edirəm ki, hər şey qaydasındadır.\n\n{son_tarih} tarixli sifarişiniz üçün bir daha təşəkkür edirik: "
                         "{son_urun}. Sizinlə işləmək bizim üçün həmişə böyük məmnuniyyətdir.",
-        "giris_urunsuz": "Ümid edirəm ki, hər şey qaydasındadır.\n\nKeçmişdə Gökerplast-ı seçdiyiniz üçün bir daha təşəkkür edirik. "
-                         "Sizinlə işləmək bizim üçün həmişə böyük məmnuniyyətdir.",
-        "ana_metin": "Yeni dövr üçün möhür ehtiyaclarınızı planlaşdırırsınızsa, eyni məhsulu loqo çapı və seriya nömrələnməsi "
-                     "daxil olmaqla qısa müddətdə hazırlaya, aktual qiymət və təhvil müddəti barədə məlumatı elə həmin gün "
-                     "paylaşa bilərik.\n\nFərqli modelə ehtiyacınız olarsa, kəmər, kabel, konteyner və sayğac möhürləri başda "
-                     "olmaqla digər məhsul qruplarımızla da məmnuniyyətlə kömək edərik.\n\nSizə lazım olan model və miqdarı bu "
-                     "məktuba qısaca yazmağınız kifayətdir, qalanını biz həll edərik.",
+        "giris_urunsuz": "Ümid edirəm ki, hər şey qaydasındadır.\n\nKeçmişdə bizimlə əməkdaşlıq etdiyiniz üçün bir daha təşəkkür edirik. Sizinlə işləmək bizim üçün həmişə böyük məmnuniyyətdir.",
+        "ana_metin": "Yeni dövr üçün ehtiyaclarınızı planlaşdırırsınızsa, eyni məhsulları sizin üçün tez hazırlaya və cari qiymət və çatdırılma müddətlərimizi həmin gün təqdim edə bilərik.\n\nFərqli bir ehtiyacınız olarsa, digər məhsul və xidmətlərimizlə də məmnuniyyətlə kömək edərik.\n\nEhtiyacınızı və miqdarı bu e-poçta qısaca yazmağınız kifayətdir – qalanını biz həll edəcəyik.",
         "kapanis": "Uğurlar və xoş günlər arzulayıram.\n\nHörmətlə,",
         "ret_metni": "Bu məktubları almaq istəmirsinizsə, bu məktuba 'ÇIXAR' yazaraq cavab verə bilərsiniz.",
         "cikis_kelimesi": "ÇIXAR", "imza_unvan": "",
         "aylar": "yanvar,fevral,mart,aprel,may,iyun,iyul,avqust,sentyabr,oktyabr,noyabr,dekabr",
         "tarih_kalip": "{g} {ay} {y}", "binlik": ".", "adet": "{n} ədəd", "grup": "({grup})",
         "iki_kalip": "{a} və {b}", "diger": "{a}, {b} və digər məhsullar",
-        "urun_gruplari": "kayış mühürü=kəmər möhürləri\nsayaç mühürü=sayğac möhürləri\nplastik kablo mühürü=plastik kabel möhürləri\n"
-                         "alüminyum kablo mühürü=alüminium kabel möhürləri\nkonteyner mühürü=konteyner möhürləri\n"
-                         "varil mühürü=çəllək möhürləri\nasma kilit mühürü=asma qıfıl möhürləri\nboncuk mühür=muncuq möhürlər\n"
-                         "güvenlik etiketi=təhlükəsizlik etiketləri\nsabit mesafeli mühür=sabit uzunluqlu möhürlər\n"
-                         "kasa mühürü=qutu möhürləri\nnumune şişesi=nümunə şüşələri\nmühür teli=möhür məftili",
+        "urun_gruplari": "",
     },
 }
 
@@ -620,62 +494,34 @@ def selam_olustur(paket, h, firma):
 # 🔁 OTOMATİK TAKİP METİNLERİ (yanıt gelmezse X gün sonra giden kısa hatırlatmalar)
 # ------------------------------------------------------------------
 TAKIP_METINLERI = {
-    "tr": ("Daha önce gönderdiğim e-postayı kısaca hatırlatmak istedim. Yeni dönem mühür ihtiyacınız varsa model ve adedi "
-           "yazmanız yeterli; güncel fiyat ve termin bilgisini aynı gün iletiyoruz.",
-           "Son kez kısaca yazıyorum; şu an bir ihtiyacınız yoksa hiç sorun değil. İleride güvenlik mühürü konusunda destek "
-           "gerekirse bu e-postaya yanıt vermeniz yeterli, memnuniyetle yardımcı oluruz."),
-    "en": ("I just wanted to briefly follow up on my previous email. If you have any upcoming seal requirements, simply reply "
-           "with the model and quantity and we will send you current pricing and lead time the same day.",
-           "This is my last short follow-up – if there is no need at the moment, that is perfectly fine. Should you need "
-           "security seals in the future, just reply to this email and we will be glad to help."),
-    "de": ("ich wollte kurz an meine vorherige E-Mail erinnern. Falls Sie demnächst Plomben benötigen, nennen Sie uns einfach "
-           "Modell und Menge – Preise und Lieferzeit erhalten Sie noch am selben Tag.",
-           "dies ist meine letzte kurze Nachricht – wenn aktuell kein Bedarf besteht, ist das selbstverständlich in Ordnung. "
-           "Sollten Sie künftig Sicherheitsplomben benötigen, antworten Sie einfach auf diese E-Mail; wir helfen Ihnen gerne."),
-    "fr": ("Je me permets de revenir brièvement vers vous au sujet de mon précédent e-mail. Si vous avez un besoin prochain en "
-           "scellés, indiquez-nous simplement le modèle et la quantité : nous vous enverrons prix et délais dans la journée.",
-           "Ceci est mon dernier petit message : s'il n'y a pas de besoin pour le moment, aucun souci. Si vous avez besoin de "
-           "scellés de sécurité à l'avenir, il vous suffit de répondre à cet e-mail ; nous serons ravis de vous aider."),
-    "es": ("Le escribo brevemente para hacer seguimiento a mi correo anterior. Si tiene alguna necesidad próxima de precintos, "
-           "indíquenos el modelo y la cantidad y le enviaremos precios y plazos el mismo día.",
-           "Este es mi último breve mensaje: si en este momento no tiene necesidad, no hay ningún problema. Si en el futuro "
-           "necesita precintos de seguridad, basta con responder a este correo y le ayudaremos con gusto."),
-    "it": ("mi permetto di ricontattarvi brevemente in merito alla mia precedente e-mail. Se avete un fabbisogno di sigilli in "
-           "arrivo, indicateci semplicemente modello e quantità: vi invieremo prezzi e tempi di consegna in giornata.",
-           "questo è il mio ultimo breve messaggio: se al momento non avete necessità, nessun problema. Se in futuro vi "
-           "serviranno sigilli di sicurezza, basta rispondere a questa e-mail e saremo lieti di aiutarvi."),
-    "pt": ("Escrevo apenas para dar seguimento ao meu e-mail anterior. Se tiver alguma necessidade de selos em breve, basta "
-           "indicar o modelo e a quantidade e enviaremos preços e prazos no próprio dia.",
-           "Esta é a minha última breve mensagem: se neste momento não houver necessidade, não há qualquer problema. Se no "
-           "futuro precisar de selos de segurança, basta responder a este e-mail e teremos todo o gosto em ajudar."),
-    "nl": ("Graag kom ik nog even kort terug op mijn vorige e-mail. Heeft u binnenkort zegels nodig? Laat ons het model en "
-           "aantal weten, dan ontvangt u dezelfde dag prijzen en levertijden.",
-           "Dit is mijn laatste korte bericht: als er op dit moment geen behoefte is, is dat uiteraard geen probleem. Heeft u "
-           "in de toekomst veiligheidszegels nodig, reageer dan gewoon op deze e-mail; wij helpen u graag."),
-    "pl": ("Pozwolę sobie krótko nawiązać do mojej poprzedniej wiadomości. Jeśli wkrótce będą Państwo potrzebować plomb, "
-           "wystarczy podać model i ilość – ceny i terminy prześlemy jeszcze tego samego dnia.",
-           "To moja ostatnia krótka wiadomość – jeśli obecnie nie ma takiej potrzeby, nie ma problemu. Gdyby w przyszłości "
-           "potrzebowali Państwo plomb zabezpieczających, wystarczy odpowiedzieć na tę wiadomość; chętnie pomożemy."),
-    "ro": ("Revin pe scurt la e-mailul meu anterior. Dacă veți avea în curând nevoie de sigilii, este suficient să ne indicați "
-           "modelul și cantitatea, iar noi vă trimitem prețurile și termenele în aceeași zi.",
-           "Acesta este ultimul meu mesaj scurt: dacă în acest moment nu aveți nevoie, nu este nicio problemă. Dacă pe viitor "
-           "veți avea nevoie de sigilii de securitate, răspundeți simplu la acest e-mail și vă vom ajuta cu plăcere."),
-    "ru": ("Позвольте кратко напомнить о моём предыдущем письме. Если в ближайшее время Вам понадобятся пломбы, просто "
-           "укажите модель и количество — цены и сроки мы пришлём в тот же день.",
-           "Это моё последнее короткое письмо: если сейчас потребности нет, ничего страшного. Если в будущем Вам понадобятся "
-           "пломбы, просто ответьте на это письмо — мы с удовольствием поможем."),
-    "uk": ("Дозвольте коротко нагадати про мій попередній лист. Якщо найближчим часом Вам знадобляться пломби, просто "
-           "вкажіть модель і кількість — ціни та терміни ми надішлемо того ж дня.",
-           "Це мій останній короткий лист: якщо зараз потреби немає, нічого страшного. Якщо в майбутньому Вам знадобляться "
-           "пломби, просто дайте відповідь на цей лист — ми з радістю допоможемо."),
-    "ar": ("أود فقط التذكير باختصار برسالتي السابقة. إذا كانت لديكم حاجة قريبة إلى الأختام، يكفي ذكر الطراز والكمية وسنرسل "
-           "لكم الأسعار ومواعيد التسليم في اليوم نفسه.",
-           "هذه رسالتي القصيرة الأخيرة؛ إذا لم تكن لديكم حاجة حالياً فلا بأس إطلاقاً. وإذا احتجتم مستقبلاً إلى أختام الأمان، "
-           "يكفي الرد على هذه الرسالة ويسعدنا مساعدتكم."),
-    "az": ("Əvvəlki məktubumu qısaca xatırlatmaq istədim. Yaxın vaxtlarda möhürə ehtiyacınız olarsa, model və miqdarı "
-           "yazmağınız kifayətdir; aktual qiymət və təhvil müddətini elə həmin gün göndəririk.",
-           "Bu, son qısa məktubumdur; hazırda ehtiyacınız yoxdursa, heç bir problem yoxdur. Gələcəkdə təhlükəsizlik möhürünə "
-           "ehtiyacınız olarsa, bu məktuba cavab verməyiniz kifayətdir, məmnuniyyətlə kömək edərik."),
+    "tr": ("Önceki e-postamı kısaca hatırlatmak istedim. Yakın zamanda bir ihtiyacınız varsa ürünü ve adedi yazmanız yeterli; güncel fiyat ve termin bilgisini aynı gün iletiyoruz.",
+           "Bu son kısa hatırlatmam – şu an bir ihtiyacınız yoksa hiç sorun değil. İleride herhangi bir konuda ihtiyacınız olursa bu e-postaya yanıt vermeniz yeterli, memnuniyetle yardımcı oluruz."),
+    "en": ("I just wanted to briefly follow up on my previous email. If you have any upcoming requirements, simply reply with what you need and the quantity, and we will send you current pricing and lead time the same day.",
+           "This is my last short follow-up – if there is no need at the moment, that is perfectly fine. Should you need anything in the future, just reply to this email and we will be glad to help."),
+    "de": ("ich wollte kurz an meine vorherige E-Mail erinnern. Wenn bei Ihnen demnächst Bedarf besteht, antworten Sie einfach mit Produkt und Menge – wir senden Ihnen noch am selben Tag aktuelle Preise und Lieferzeiten.",
+           "Dies ist meine letzte kurze Nachfrage – falls derzeit kein Bedarf besteht, ist das völlig in Ordnung. Sollten Sie in Zukunft etwas benötigen, antworten Sie einfach auf diese E-Mail; wir helfen Ihnen gerne weiter."),
+    "fr": ("Je me permets de revenir brièvement vers vous au sujet de mon précédent e-mail. Si vous avez un besoin prochainement, il vous suffit de répondre en indiquant le produit et la quantité ; nous vous enverrons nos prix et délais actuels le jour même.",
+           "Ceci est ma dernière courte relance – s'il n'y a pas de besoin pour le moment, ce n'est absolument pas un problème. Si vous avez besoin de quoi que ce soit à l'avenir, répondez simplement à cet e-mail et nous serons ravis de vous aider."),
+    "es": ("Solo quería hacer un breve seguimiento de mi correo anterior. Si tiene alguna necesidad próximamente, basta con responder indicando el producto y la cantidad, y le enviaremos precios y plazos actualizados el mismo día.",
+           "Este es mi último breve seguimiento: si en este momento no tiene ninguna necesidad, no hay ningún problema. Si en el futuro necesita algo, simplemente responda a este correo y estaremos encantados de ayudarle."),
+    "it": ("volevo ricontattarvi brevemente in merito alla mia precedente e-mail. Se avete un'esigenza a breve, è sufficiente rispondere indicando prodotto e quantità e vi invieremo prezzi e tempi di consegna aggiornati in giornata.",
+           "Questo è il mio ultimo breve promemoria: se al momento non avete esigenze, nessun problema. Se in futuro doveste avere bisogno di qualcosa, rispondete semplicemente a questa e-mail e saremo lieti di aiutarvi."),
+    "pt": ("Gostaria apenas de dar seguimento ao meu e-mail anterior. Se tiver alguma necessidade em breve, basta responder com o produto e a quantidade e enviaremos preços e prazos atualizados no mesmo dia.",
+           "Este é o meu último breve contacto – se de momento não houver necessidade, não há qualquer problema. Se precisar de algo no futuro, basta responder a este e-mail e teremos todo o gosto em ajudar."),
+    "nl": ("Ik wilde graag kort terugkomen op mijn vorige e-mail. Als u binnenkort iets nodig heeft, beantwoord deze e-mail dan gewoon met het product en de hoeveelheid; wij sturen u dezelfde dag actuele prijzen en levertijden.",
+           "Dit is mijn laatste korte herinnering – als er op dit moment geen behoefte is, is dat helemaal geen probleem. Mocht u in de toekomst iets nodig hebben, beantwoord dan gewoon deze e-mail; wij helpen u graag."),
+    "pl": ("Pozwolę sobie krótko nawiązać do mojej poprzedniej wiadomości. Jeśli w najbliższym czasie pojawi się zapotrzebowanie, wystarczy odpowiedzieć, podając produkt i ilość – tego samego dnia prześlemy aktualne ceny i terminy realizacji.",
+           "To moja ostatnia krótka wiadomość w tej sprawie – jeśli obecnie nie ma takiej potrzeby, nie ma problemu. Gdyby w przyszłości czegoś Państwo potrzebowali, wystarczy odpowiedzieć na tę wiadomość, a chętnie pomożemy."),
+    "ro": ("Am dorit să revin pe scurt la e-mailul meu anterior. Dacă aveți o necesitate în perioada următoare, este suficient să răspundeți cu produsul și cantitatea, iar noi vă trimitem prețurile și termenele actuale în aceeași zi.",
+           "Acesta este ultimul meu scurt mesaj de revenire – dacă momentan nu aveți nevoie, nu este nicio problemă. Dacă pe viitor veți avea nevoie de ceva, răspundeți simplu la acest e-mail și vă vom ajuta cu plăcere."),
+    "ru": ("Позвольте коротко напомнить о моём предыдущем письме. Если в ближайшее время у Вас появится потребность, просто ответьте, указав продукт и количество, — мы в тот же день пришлём актуальные цены и сроки поставки.",
+           "Это моё последнее короткое напоминание — если сейчас потребности нет, ничего страшного. Если в будущем Вам что-то понадобится, просто ответьте на это письмо, и мы с удовольствием поможем."),
+    "uk": ("Дозвольте коротко нагадати про мій попередній лист. Якщо найближчим часом у Вас з'явиться потреба, просто дайте відповідь, зазначивши продукт і кількість, — ми того ж дня надішлемо актуальні ціни та терміни постачання.",
+           "Це моє останнє коротке нагадування — якщо зараз потреби немає, нічого страшного. Якщо в майбутньому Вам щось знадобиться, просто дайте відповідь на цей лист, і ми з радістю допоможемо."),
+    "ar": ("أود فقط متابعة رسالتي السابقة باختصار. إذا كانت لديكم أي احتياجات قريباً، يكفي الرد بذكر المنتج والكمية، وسنرسل لكم الأسعار ومواعيد التسليم الحالية في اليوم نفسه.",
+           "هذه آخر متابعة قصيرة مني – إذا لم تكن لديكم حاجة في الوقت الحالي فلا بأس على الإطلاق. وإذا احتجتم إلى أي شيء مستقبلاً، يكفي الرد على هذه الرسالة وسيسعدنا مساعدتكم."),
+    "az": ("Əvvəlki e-poçtumu qısaca xatırlatmaq istədim. Yaxın vaxtlarda ehtiyacınız olarsa, məhsulu və miqdarı yazmağınız kifayətdir – cari qiymət və çatdırılma müddətini həmin gün göndərəcəyik.",
+           "Bu, mənim son qısa xatırlatmamdır – hazırda ehtiyacınız yoxdursa, heç bir problem yoxdur. Gələcəkdə nəyəsə ehtiyacınız olarsa, sadəcə bu e-poçta cavab verin, məmnuniyyətlə kömək edərik."),
 }
 for _kod, (_t1, _t2) in TAKIP_METINLERI.items():
     DIL_PAKETLERI[_kod].update({"takip_1": _t1, "takip_2": _t2})

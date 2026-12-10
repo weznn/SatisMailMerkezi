@@ -232,7 +232,7 @@ def sayfa():
             belge = c2.text_input("Belge / fatura no")
             tutar = c1.number_input("Tutar", min_value=0.0, step=100.0)
             para = c2.selectbox("Para birimi", ["TRY", "USD", "EUR", "GBP"])
-            urun = st.text_input("Ürünler", placeholder="ör. GP413 (5.000 adet) + GP625 (500 adet)")
+            urun = st.text_input("Ürünler", placeholder="ör. AB413 (5.000 adet) + XY625 (500 adet)")
             if st.form_submit_button("🛒 Siparişi kaydet", disabled=not sahibi):
                 with oturum() as s:
                     siparis_ekle(s, u.id, s.get(Musteri, mid), st_tarih.isoformat(), tutar, para, urun, belge)

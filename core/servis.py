@@ -724,7 +724,7 @@ def okumayi_kapat_tek_sefer(s):
 
 
 def kendi_alan_adlarimiz(s):
-    alanlar = {"gokerplast.com", "gokerplast.com.tr"}
+    alanlar = set()
     for (e,) in s.execute(select(MailHesabi.eposta)):
         if e and "@" in e:
             alanlar.add(e.split("@", 1)[1].lower())

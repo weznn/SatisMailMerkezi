@@ -4,6 +4,7 @@ from datetime import date, datetime
 
 import pandas as pd
 
+from .config import URUN_KODU_DESENI
 from .dil import doldur, grup_cevirileri, sayi_bicimle
 
 UNLU = set("aeıioöuüAEIİOÖUÜ")
@@ -213,13 +214,10 @@ def tarih_iso(deger):
     return ""
 
 
-URUN_GRUPLARI = [   # gokerplast.com.tr ürün grupları (Türkçe adlar; diğer dillere dil paketindeki tabloyla çevrilir)
-    (r"^GP41\d|^GP570", "kayış mühürü"), (r"^GP110|^GP130", "sayaç mühürü"),
-    (r"^GP433", "plastik kablo mühürü"), (r"^GP434", "alüminyum kablo mühürü"),
-    (r"^GP42[23]", "konteyner mühürü"), (r"^GP510", "varil mühürü"), (r"^GP5[23]0", "asma kilit mühürü"),
-    (r"^GP540", "boncuk mühür"), (r"^GP640", "güvenlik etiketi"), (r"^GP56[05]", "sabit mesafeli mühür"),
-    (r"^GP73[12]", "kasa mühürü"), (r"^GP625", "numune şişesi"), (r"^GP15[23]", "mühür teli"),
+URUN_GRUPLARI = [   # (ürün kodu deseni, Türkçe ürün grubu adı) — kendi ürünlerinize göre doldurun.
+    # ör. (r"^AB41\d", "kayış"), (r"^XY1[0-3]", "yedek parça")   — diğer dillere dil paketindeki tabloyla çevrilir
 ]
+URUN_KODU_RE = re.compile(r"\b(" + URUN_KODU_DESENI + r")")
 
 
 def urun_grubu_bul(kod):
@@ -230,12 +228,12 @@ def urun_grubu_bul(kod):
 
 
 def urun_kalemleri(son_urun_ham):
-    """'GP413 PASTEL RED (1.000 adet) + GP625 ... (500 adet)' → [('GP413', 1000), ('GP625', 500)]"""
+    """'AB413 KIRMIZI (1.000 adet) + XY625 ... (500 adet)' → [('AB413', 1000), ('XY625', 500)]"""
     if not isinstance(son_urun_ham, str) or not son_urun_ham.strip():
         return []
     kalemler = {}                                   # aynı kodun farklı renklerini birleştir: {kod: adet}
     for kalem in re.findall(r"(.*?\(\s*[\d.]+\s*adet\))(?:\s*\+\s*|\s*$)", son_urun_ham) or [son_urun_ham]:
-        kod_m = re.search(r"\b(GP\s?\d+)", kalem)
+        kod_m = URUN_KODU_RE.search(kalem)
         if not kod_m:
             continue
         kod = kod_m.group(1).replace(" ", "")
@@ -247,8 +245,8 @@ def urun_kalemleri(son_urun_ham):
 
 def urun_metni(kalemler, paket):
     """Kalemleri mail dilinde cümleye çevirir.
-    TR: '1.000 adet GP413 kayış mühürü ve 500 adet GP625 numune şişesi'
-    DE: '1.000 Stück GP413 (Bandplomben) und 500 Stück GP625 (Probenflaschen)'  → (metin, ilk ürün grubu)"""
+    TR: '1.000 adet AB413 (ürün grubu) ve 500 adet XY625'
+    DE: '1.000 Stück AB413 (Produktgruppe) und 500 Stück XY625'  → (metin, ilk ürün grubu)"""
     if not kalemler:
         return "", ""
     ceviri = grup_cevirileri(paket)

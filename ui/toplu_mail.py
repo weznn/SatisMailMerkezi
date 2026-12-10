@@ -388,7 +388,7 @@ def _gorsel_alani(amac):
         gorseller = []
     st.session_state["tm_gorseller"] = gorseller
     st.text_input("Görsele tıklanınca açılacak link (isteğe bağlı)", key="tm_gorsel_link",
-                  placeholder="https://www.gokerplast.com.tr/urunler")
+                  placeholder="https://www.sirketiniz.com/urunler")
     st.caption("💡 Spama düşmemek için: metin + 1-3 görsel ideal; sadece görselden oluşan mail atmayın.")
 
 

@@ -9,6 +9,7 @@ from datetime import datetime
 import requests
 from bs4 import BeautifulSoup
 
+from .config import FIRMA_ADI
 from .dil import DIL_ADLARI, DIL_PAKETLERI, PAKET_ALANLARI
 from .kisi import URUN_GRUPLARI
 
@@ -48,10 +49,8 @@ def scrape_website_text(url):
     return metin
 
 
-VARSAYILAN_TANITIM = ("Gökerplast, 1988'den beri plastik ve metal güvenlik mühürleri üreten bir firmadır: kayış, kablo, "
-                      "konteyner, sayaç ve varil mühürleri, asma kilit mühürler ve güvenlik etiketleri. Mühürlere firmaya "
-                      "özel logo baskısı ve seri numaralandırma yapılabilir. Lojistik, gıda, ilaç, enerji, perakende, banka, "
-                      "laboratuvar, konteyner taşımacılığı gibi 16 sektöre hizmet verir.")
+VARSAYILAN_TANITIM = ("Firmamızı, ürün ve hizmetlerimizi, hizmet verdiğimiz sektörleri ve bizi rakiplerimizden ayıran "
+                      "özellikleri 2-3 cümleyle buraya yazın. Yapay zeka maillerdeki kişisel cümleyi bu tanıtıma göre kurar.")
 
 
 # ------------------------------------------------------------------
@@ -82,7 +81,7 @@ def generate_ai_intro(company_name, website_content, urun_metni_, son_tarih, tan
     """Firmanın sitesine bakıp sektörüne özel TEK sıcak cümleyi MAİLİN DİLİNDE yazar. (metin, hata) döner;
     hata olursa metin boş olur → hata mesajı ASLA müşteriye giden maile girmez."""
     tr_ad, en_ad, yerel_ad = DIL_ADLARI.get(dil, ("", "English", "English"))[:3]
-    prompt = f"""Sen Gökerplast'ın satış temsilcisisin ve eski bir müşterine sıcak, samimi ama profesyonel bir e-posta yazıyorsun.
+    prompt = f"""Sen {(FIRMA_ADI + ' firmasının') if FIRMA_ADI else 'firmamızın'} satış temsilcisisin ve eski bir müşterine sıcak, samimi ama profesyonel bir e-posta yazıyorsun.
 
 BİZ: {tanitim}
 
@@ -91,8 +90,8 @@ Son siparişi: {son_tarih or "bilinmiyor"} — {urun_metni_ or "bilinmiyor"}
 Müşterinin web sitesinden alınan metin: {website_content[:1800] if website_content else "yok"}
 
 GÖREV: Mailin ortasına girecek TEK bir cümle yaz. Bu cümle, müşterinin ne iş yaptığına (web sitesinden anladığın kadarıyla)
-değinsin ve güvenlik mühürlerinin onların işinde nasıl bir fayda sağladığını (ör. sevkiyat güvenliği, izlenebilirlik,
-müdahale tespiti, sayaç/ekipman güvenliği) doğal ve içten bir dille bağlasın.
+değinsin ve ürün/hizmetlerimizin (BİZ bölümünde anlatılan) onların işinde nasıl bir fayda sağlayabileceğini
+doğal ve içten bir dille bağlasın.
 
 DİL: Cümleyi {en_ad} ({yerel_ad}) dilinde yaz. O dilin ana dili konuşucusu gibi, o ülkenin resmi iş yazışması üslubuyla yaz
 (ör. Almanca'da "Sie", Fransızca'da "vous", Rusça'da "Вы", Türkçe'de "siz"). Çeviri kokan kalıplardan kaçın.
@@ -119,8 +118,8 @@ def paket_cevir(hedef, kaynak_paket, ai_provider, api_key, model_adi):
     kaynak = {a: kaynak_paket.get(a, "") for a in PAKET_ALANLARI}
     kaynak["urun_gruplari"] = "\n".join(f"{ad}={ad}" for _, ad in URUN_GRUPLARI)
     ornek = {a: DIL_PAKETLERI["en"].get(a, "") for a in PAKET_ALANLARI}
-    prompt = f"""You are a senior B2B localization specialist. Localize this Turkish sales e-mail template pack of Gökerplast
-(a Turkish manufacturer of plastic and metal security seals) into {en_ad} ({yerel_ad}).
+    prompt = f"""You are a senior B2B localization specialist. Localize this Turkish B2B sales e-mail template pack
+into {en_ad} ({yerel_ad}).
 Write as a native speaker writing a polite business e-mail in that country — natural, not a literal translation.
 
 Return ONLY one JSON object with exactly the same keys as the source. No markdown, no comments.
@@ -146,7 +145,7 @@ RULES
 - cikis_kelimesi: one short UPPERCASE word or phrase in the target language that recipients reply with to unsubscribe;
   ret_metni must contain exactly that word.
 - imza_unvan: translate it if not empty, else "".
-- Product codes (GP413 …) and the brand name Gökerplast stay unchanged.
+- Product codes and company/brand names stay unchanged.
 
 English version for reference (same meaning, already localized):
 {json.dumps(ornek, ensure_ascii=False)}

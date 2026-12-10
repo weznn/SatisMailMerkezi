@@ -1,4 +1,4 @@
-"""Gökerplast Satış Mail Merkezi — çok kullanıcılı kampanya, otomatik takip ve geri dönüş takibi.
+"""Satış Mail Merkezi — çok kullanıcılı kampanya, otomatik takip ve geri dönüş takibi.
 Çalıştırma:  streamlit run app.py      (arka plan gönderimi için ayrıca:  python worker.py)"""
 import hmac
 import time
@@ -71,7 +71,7 @@ def cerezle_giris():
 
 
 def ilk_kurulum():
-    st.title(f"📨 {FIRMA_ADI} Satış Mail Merkezi — İlk kurulum")
+    st.title(f"📨 {FIRMA_ADI + ' ' if FIRMA_ADI else ''}Satış Mail Merkezi — İlk kurulum")
     st.info("Henüz kullanıcı yok. Yönetici hesabını oluşturun. Satış ekibini daha sonra **Yönetim** sayfasından eklersiniz.")
     with st.form("kurulum"):
         ad = st.text_input("Ad Soyad")

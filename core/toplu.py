@@ -12,6 +12,7 @@ from datetime import date
 import pandas as pd
 from sqlalchemy import select, update
 
+from .config import FIRMA_ADI
 from .db import Hatirlatma, Kampanya, Mesaj, Musteri, Yanit, kaydet_islem, simdi
 from .dil import DIL_ADLARI, dil_tespit, doldur, normalize_metin, selam_olustur, tarih_bicimle
 from .kisi import ISIMLER, clean_company_name, hitap_bilgisi, tarih_iso, urun_kalemleri, urun_metni
@@ -26,53 +27,46 @@ AMACLAR = {"yeni": "Yeni müşteri kazanımı", "geri": "Eski müşteriyi geri k
 SABLONLAR = {
     "yeni": {
         "en": {
-            "konu": "Tamper-evident security seals for {firma}",
+            "konu": "A quick introduction for {firma}",
             "govde": (
-                "I am writing from Gökerplast, a manufacturer of plastic and metal security seals since 1988.\n\n"
-                "[I understand that {firma} provides {hizmetler} services, so I thought our products could be relevant to "
-                "your team. ]"
-                "Our tamper-evident seals are widely used on fire extinguishers, alarm and control panels, fire cabinets, "
-                "meters and service equipment – any unauthorised opening is visible at a glance.\n\n"
-                "We manufacture in-house with short lead times, offer custom printing and numbering (logo, sequential "
-                "numbers, barcodes) and ship worldwide, including regularly to the UK.\n\n"
-                "Would you like to receive our catalogue and a few free samples? Simply reply with your delivery "
-                "address and I will arrange it.\n\n"
+                "I am reaching out[ from {sirket}] to briefly introduce our products and services.\n\n"
+                "[I understand that {firma} provides {hizmetler} services, so I thought we could be relevant to your "
+                "team. ]We focus on reliable quality, short lead times and quick, personal service.\n\n"
+                "Would you like me to send you our catalogue and current price list? Simply reply to this email and I "
+                "will arrange it.\n\n"
                 "Kind regards,"),
         },
         "tr": {
-            "konu": "{firma} için güvenlik mühürü çözümleri",
+            "konu": "{firma} için kısa bir tanıtım",
             "govde": (
-                "1988'den bu yana plastik ve metal güvenlik mühürleri üreten Gökerplast'tan yazıyorum.\n\n"
+                "Ürün ve hizmetlerimizi kısaca tanıtmak için[ {sirket} adına] yazıyorum.\n\n"
                 "[{firma} firmasının {hizmetler} hizmetleri verdiğini gördüm; ürünlerimizin işinize yarayabileceğini "
-                "düşündüm. ]Mühürlerimiz yangın tüplerinden pano ve dolaplara, sayaçlardan konteyner ve araçlara kadar, "
-                "yetkisiz açılmanın tek bakışta anlaşılması gereken her yerde kullanılıyor.\n\n"
-                "Kendi tesisimizde üretiyor, kısa terminle teslim ediyor; logo, sıra numarası ve barkod baskısıyla "
-                "firmanıza özel mühür hazırlayabiliyoruz.\n\n"
-                "Kataloğumuzu ve birkaç ücretsiz numuneyi göndermemi ister misiniz? Bu e-postaya teslimat adresinizi "
-                "yazmanız yeterli.\n\n"
+                "düşündüm. ]Güvenilir kalite, kısa termin ve hızlı, ilgili bir hizmet anlayışıyla çalışıyoruz.\n\n"
+                "Kataloğumuzu ve güncel fiyat listemizi göndermemi ister misiniz? Bu e-postaya yanıt vermeniz "
+                "yeterli.\n\n"
                 "Saygılarımla,"),
         },
     },
     "geri": {
         "en": {
-            "konu": "Gökerplast – checking in with {firma}",
+            "konu": "Checking in with {firma}[ – {sirket}]",
             "govde": (
                 "[Your last order with us was {son_urun} in {son_tarih}. ]It has been a while since we last worked "
                 "together, and I wanted to check in to see whether we can support you again.\n\n"
-                "Since then we have expanded our range of plastic and metal security seals, shortened our lead times "
-                "and can offer custom printed and numbered seals at competitive prices.\n\n"
-                "If you have any upcoming requirements, simply reply with the model and quantity and we will send you "
-                "current pricing and lead time the same day.\n\n"
+                "Since then we have expanded our range, shortened our lead times and can offer you competitive "
+                "prices.\n\n"
+                "If you have any upcoming requirements, simply reply with what you need and the quantity, and we will "
+                "send you current pricing and lead time the same day.\n\n"
                 "Kind regards,"),
         },
         "tr": {
-            "konu": "{firma} – yeni dönem mühür ihtiyaçlarınız",
+            "konu": "{firma} – yeni dönem ihtiyaçlarınız",
             "govde": (
                 "[En son {son_tarih} tarihinde {son_urun} siparişinizle birlikte çalışmıştık. ]Bir süredir birlikte "
                 "çalışmadığımızı fark ettim ve tekrar destek olabileceğimiz bir konu olup olmadığını sormak istedim.\n\n"
-                "Bu süreçte ürün yelpazemizi genişlettik, terminlerimizi kısalttık; firmanıza özel baskılı ve numaralı "
-                "mühürleri uygun fiyatlarla sunabiliyoruz.\n\n"
-                "Yakın zamanda bir ihtiyacınız varsa model ve adedi yazmanız yeterli; güncel fiyat ve termin bilgisini "
+                "Bu süreçte ürün yelpazemizi genişlettik, terminlerimizi kısalttık ve uygun fiyatlarla hizmet "
+                "verebiliyoruz.\n\n"
+                "Yakın zamanda bir ihtiyacınız varsa ürünü ve adedi yazmanız yeterli; güncel fiyat ve termin bilgisini "
                 "aynı gün iletiyoruz.\n\n"
                 "Saygılarımla,"),
         },
@@ -81,6 +75,7 @@ SABLONLAR = {
 ALANLAR = {
     "firma": "Firma adı (sadeleştirilmiş)", "kisi": "Yetkili kişi", "hizmetler": "Faaliyet / hizmetler",
     "bolge": "Bölge", "sehir": "Şehir", "ulke": "Ülke", "son_urun": "Son aldığı ürün", "son_tarih": "Son alım tarihi",
+    "sirket": "Kendi şirketinizin adı (ayarlardaki FIRMA_ADI)",
 }
 
 
@@ -99,19 +94,15 @@ def hazir_dil_var_mi(amac, dil):
 
 # Görselli tanıtım: {gorseller} yazan paragraf, yüklenen ürün görselleriyle değişir
 SABLONLAR["gorsel"] = {
-    "en": {"konu": "New from Gökerplast: security seals for {firma}", "govde": (
-        "I'd like to share a quick look at some of our most popular security seals – we have been manufacturing "
-        "plastic and metal seals in-house since 1988.\n\n{gorseller}\n\n"
-        "All models can be custom printed and numbered with your logo, sequential numbers or barcodes, and we ship "
-        "worldwide with short lead times.\n\n"
-        "If any of these could be useful for {firma}, simply reply and I will send prices and free samples.\n\n"
+    "en": {"konu": "A quick look at our products for {firma}", "govde": (
+        "I'd like to share a quick look at some of our most popular products.\n\n{gorseller}\n\n"
+        "We deliver with short lead times and can tailor our offer to your needs.\n\n"
+        "If any of these could be useful for {firma}, simply reply and I will send prices and further details.\n\n"
         "Kind regards,")},
-    "tr": {"konu": "Gökerplast'tan yeni ürünler – {firma}", "govde": (
-        "1988'den bu yana kendi tesisimizde ürettiğimiz plastik ve metal güvenlik mühürlerimizden bazılarını "
-        "paylaşmak istedim.\n\n{gorseller}\n\n"
-        "Tüm modellerde logo, sıra numarası ve barkod baskısıyla firmanıza özel üretim yapabiliyor, kısa terminle "
-        "teslim ediyoruz.\n\n"
-        "{firma} için uygun bir model varsa bu e-postaya yanıt vermeniz yeterli; fiyat ve ücretsiz numune "
+    "tr": {"konu": "{firma} için öne çıkan ürünlerimiz", "govde": (
+        "En çok tercih edilen ürünlerimizden bazılarını kısaca paylaşmak istedim.\n\n{gorseller}\n\n"
+        "Kısa terminle teslim ediyor, ihtiyaçlarınıza göre özel çözümler sunabiliyoruz.\n\n"
+        "{firma} için uygun bir ürün varsa bu e-postaya yanıt vermeniz yeterli; fiyat ve detayları "
         "gönderelim.\n\n"
         "Saygılarımla,")},
 }
@@ -184,7 +175,8 @@ def musteri_degerleri(m, paket, dil):
     son_urun, urun_grubu = urun_metni(m.urunler, paket)
     return {"firma": m.firma or m.firma_ham, "kisi": h["tam"] or h["ad"], "hizmetler": hizmet_metni(m.sektor, dil),
             "bolge": m.bolge, "sehir": m.sehir, "ulke": m.ulke, "son_urun": son_urun, "urun_grubu": urun_grubu,
-            "son_tarih": tarih_bicimle(m.son_siparis, paket), "hitap": hitap}, isimle
+            "son_tarih": tarih_bicimle(m.son_siparis, paket), "hitap": hitap,
+            "sirket": FIRMA_ADI}, isimle
 
 
 def ozel_icerik(m, sablon, paket, dil, ai_text="", gorsel_var=False):
